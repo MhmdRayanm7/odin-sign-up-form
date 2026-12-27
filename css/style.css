@@ -1,8 +1,14 @@
+/* #region Base Styles */
+
 @font-face {
   font-family: "Norse";
   src: url("../assets/fonts/Norsebold.otf") format("opentype");
   font-weight: 700;
   font-display: swap;
+}
+
+:root {
+  --primary-color: #345544;
 }
 
 * {
@@ -25,27 +31,19 @@ main {
   min-height: 100vh;
 }
 
+/* #endregion */
+
+/* #region Brand Panel */
+
 .brand-panel {
   flex: 2;
-  background-image: url("../assets/images/background.avif");
-  background-size: cover;
-  background-position: center;
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
-  position: relative;
-}
-.photo-credit {
-  position: absolute;
-  bottom: 1rem;
-  left: 1rem;
-  padding: 0.25rem 0.5rem;
-  color: white;
-  background-color: rgb(0 0 0 / 60%);
-}
-
-.photo-credit a {
-  color: inherit;
+  background-image: url("../assets/images/background.avif");
+  background-size: cover;
+  background-position: center;
 }
 
 .brand-mark {
@@ -68,15 +66,32 @@ main {
   color: white;
 }
 
+.photo-credit {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  padding: 0.25rem 0.5rem;
+  color: white;
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.photo-credit a {
+  color: inherit;
+}
+
+/* #endregion */
+
+/* #region Signup Panel */
+
 .signup-panel {
   flex: 3;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   gap: 1.5rem;
   padding: 3rem;
   background-color: #f8f9f5;
-  align-items: center;
 }
 
 .signup-header,
@@ -93,6 +108,17 @@ main {
 
 .signup-header p {
   margin: 0.5rem 0 0;
+  color: #596459;
+}
+
+/* #endregion */
+
+/* #region Form Layout */
+
+.signup-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
 .form-fields {
@@ -104,7 +130,6 @@ main {
 .form-field {
   flex: 1 1 calc((100% - 1rem) / 2);
   min-width: 0;
-
   display: flex;
   flex-direction: column;
   gap: 0.375rem;
@@ -115,6 +140,10 @@ main {
   font-weight: 600;
 }
 
+/* #endregion */
+
+/* #region Input Styles */
+
 .form-field input {
   padding: 0.75rem;
   border: 1px solid #d2d7cf;
@@ -123,7 +152,7 @@ main {
 }
 
 .form-field input:focus {
-  outline: 2px solid #345544;
+  outline: 2px solid var(--primary-color);
   outline-offset: 1px;
 }
 
@@ -131,18 +160,16 @@ main {
   border-color: #dc2626;
 }
 
-.signup-panel form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
+/* #endregion */
+
+/* #region Submit Button */
 
 .signup-panel button {
   align-self: flex-start;
   padding: 0.75rem 1.5rem;
   border: none;
   border-radius: 0.375rem;
-  background-color: #345544;
+  background-color: var(--primary-color);
   color: white;
   font-weight: 600;
   cursor: pointer;
@@ -151,3 +178,10 @@ main {
 .signup-panel button:hover {
   background-color: #294535;
 }
+
+.signup-panel button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* #endregion */
