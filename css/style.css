@@ -11,3 +11,19 @@ input,
 button {
   font: inherit;
 }
+
+main {
+  display: flex;
+  min-height: 100vh;
+}
+
+.brand-panel {
+  flex: 2;
+  background-image: url("../assets/images/background.avif");
+  background-size: cover;
+  background-position: center;
+}
+
+.signup-panel {
+  flex: 3;
+}
