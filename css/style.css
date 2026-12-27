@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Norse";
+  src: url("../assets/fonts/Norsebold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -22,6 +29,29 @@ main {
   background-image: url("../assets/images/background.avif");
   background-size: cover;
   background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: rgb(0 0 0 / 45%);
+}
+
+.brand-mark img {
+  width: 3.5rem;
+  height: auto;
+}
+
+.brand-name {
+  font-family: "Norse", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
 }
 
 .signup-panel {
