@@ -4,6 +4,8 @@ A simple sign-up page built as part of The Odin Project to refresh and reinforce
 
 ## Live Demo
 
+[![Odin Sign-up Form Preview](https://github.com/user-attachments/assets/1c96b36c-95cc-4589-be21-202602bc248f)](https://mhmdrayanm7.github.io/odin-sign-up-form/)
+
 [View Live Demo](https://mhmdrayanm7.github.io/odin-sign-up-form/)
 
 ## Concepts Practiced
